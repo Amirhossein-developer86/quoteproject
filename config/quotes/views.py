@@ -4,5 +4,5 @@ from django.shortcuts import render
 
 
 def quote_view(request):
-    quote = "Success is the sum of smail efforts repeated day in and day out."
-    return render(request, "quotes/quote.html") 
+    quote = "Success is the sum of smail efforts"
+    return render(request, "quotes/quote.html", {'quote': quote}) 
